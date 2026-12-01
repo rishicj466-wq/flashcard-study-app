@@ -35,3 +35,7 @@ function deleteCard() {
 }
 
 render();
+ function shuffleCards() {
+  cards.sort(() => Math.random() - 0.5);
+  index = 0; showAnswer = false; save(); render();
+}
