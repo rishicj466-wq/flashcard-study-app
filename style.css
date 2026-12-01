@@ -1,0 +1,9 @@
+body { font-family: Arial, sans-serif; text-align: center; background: #f4f6fb; }
+.form input { padding: 8px; margin: 4px; }
+button { padding: 8px 14px; margin: 4px; cursor: pointer; }
+.card {
+  width: 320px; height: 180px; margin: 30px auto;
+  display: flex; align-items: center; justify-content: center;
+  background: #fff; border-radius: 12px; font-size: 20px;
+  box-shadow: 0 4px 12px rgba(0,0,0,.15); cursor: pointer; padding: 10px;
+}
