@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Flashcard Study App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Flashcard Study App</h1>
+
+  <div class="form">
+    <input id="question" placeholder="Question">
+    <input id="answer" placeholder="Answer">
+    <button onclick="addCard()">Add Card</button>
+  </div>
+
+  <div class="card" id="card" onclick="flipCard()">No cards yet</div>
+
+  <div class="controls">
+    <button onclick="prevCard()">Prev</button>
+    <span id="counter">0 / 0</span>
+    <button onclick="nextCard()">Next</button>
+    <button onclick="deleteCard()">Delete</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
